@@ -1,15 +1,13 @@
 "use client";
 
 import type { Dictionary } from "@/i18n";
+import type { Locale } from "@/i18n/config";
 import { useScrollVisible } from "@/hooks/useScrollVisible";
 
 const PRODUCT_IMAGES = [
-  "https://tayafood.github.io/website/assets/images/products/hat-dieu-tam-vi-toi-ot-200g.png",
-  "https://tayafood.github.io/website/assets/images/products/hat-dieu-tam-vi-rong-bien-200g.png",
-  "https://tayafood.github.io/website/assets/images/products/hat-dieu-tam-vi-pho-mai-200g.png",
-  "https://tayafood.github.io/website/assets/images/products/gia-vi-xot.png",
-  "https://tayafood.github.io/website/assets/images/products/gia-vi-rac-tam.png",
-  "https://tayafood.github.io/website/assets/images/products/gia-vi-bot-soup.png",
+  "/images/products/gia-vi-xot-taya.png",
+  "/images/products/gia-vi-rac-tam-taya.png",
+  "/images/products/gia-vi-bot-soup-taya.png",
 ];
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -21,8 +19,9 @@ const CATEGORY_COLORS: Record<string, string> = {
   "SEASONING POWDER": "bg-orange-50 text-orange-700",
 };
 
-export default function Products({ t }: { t: Dictionary }) {
+export default function Products({ t, locale }: { t: Dictionary; locale: Locale }) {
   const { ref, visible } = useScrollVisible();
+  const profileHref = locale === "vi" ? "/TAYAFOOD-PROFILE-VI.pdf" : "/TAYAFOOD-PROFILE-EN.pdf";
 
   return (
     <section id="products" className="relative overflow-hidden bg-gray-50 py-24">
@@ -72,7 +71,7 @@ export default function Products({ t }: { t: Dictionary }) {
           {/* Download CTAs */}
           <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="https://tayafood.github.io/website/assets/docs/TAYAFOOD_CATALOG.pdf"
+              href={profileHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-[#D71920] px-6 py-3.5 text-sm font-semibold text-white shadow-md shadow-red-500/20 transition hover:bg-[#b9151b]"
@@ -83,7 +82,7 @@ export default function Products({ t }: { t: Dictionary }) {
               {t.products.cta}
             </a>
             <a
-              href="https://tayafood.github.io/website/assets/docs/TAYAFOOD_PROFILE.pdf"
+              href={profileHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border-2 border-gray-200 px-6 py-3.5 text-sm font-semibold text-gray-700 transition hover:border-[#D71920] hover:text-[#D71920]"

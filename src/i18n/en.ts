@@ -59,9 +59,6 @@ const en = {
     cta: "Download Catalog (PDF)",
     ctaProfile: "Download Company Profile",
     items: [
-      { category: "FLAVORED NUTS", title: "Chili Garlic Cashews Annuts", desc: "Crispy, bold chili garlic flavor, premium 200g can" },
-      { category: "FLAVORED NUTS", title: "Seaweed Cashews Annuts", desc: "Distinctive ocean flavor, premium 200g can" },
-      { category: "FLAVORED NUTS", title: "Cheese Cashews Annuts", desc: "Rich cheese flavor, premium 200g can" },
       { category: "SAUCES & LIQUID", title: "Multi-purpose Sauce", desc: "For dipping, marinating, and hot pot cooking" },
       { category: "SEASONING POWDER", title: "Coating Seasoning", desc: "For snacks, french fries, fried chicken" },
       { category: "SEASONING POWDER", title: "Soup Base Powder", desc: "For instant noodles, pho, and soups" },

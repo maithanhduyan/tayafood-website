@@ -72,9 +72,9 @@ export default async function Home({
       <main>
         <Hero t={t} />
         <About t={t} />
-        <Products t={t} />
+        <Products t={t} locale={locale} />
         <Process t={t} />
-        <Factory t={t} />
+        <Factory t={t} locale={locale} />
         <Pricing t={t} />
         <TrialForm t={t} />
       </main>

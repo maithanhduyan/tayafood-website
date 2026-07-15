@@ -1,17 +1,19 @@
 "use client";
 
 import type { Dictionary } from "@/i18n";
+import type { Locale } from "@/i18n/config";
 import { useScrollVisible } from "@/hooks/useScrollVisible";
 
 const FACTORY_IMAGES = [
-  "https://tayafood.github.io/profile/asset/images/TAYAFOOD-09.png",
-  "https://tayafood.github.io/profile/asset/images/TAYAFOOD-10.png",
-  "https://tayafood.github.io/profile/asset/images/TAYAFOOD_ISO.jpg",
-  "https://tayafood.github.io/profile/asset/images/TAYAFOOD-06.png",
+  "/images/factory-01.jpg",
+  "/images/factory-02.jpg",
+  "/images/iso-certificate.jpg",
+  "/images/factory-03.jpg",
 ];
 
-export default function Factory({ t }: { t: Dictionary }) {
+export default function Factory({ t, locale }: { t: Dictionary; locale: Locale }) {
   const { ref, visible } = useScrollVisible();
+  const profileHref = locale === "vi" ? "/TAYAFOOD-PROFILE-VI.pdf" : "/TAYAFOOD-PROFILE-EN.pdf";
 
   return (
     <section id="factory" className="relative overflow-hidden bg-gray-50 py-24">
@@ -59,7 +61,7 @@ export default function Factory({ t }: { t: Dictionary }) {
           {/* CTA */}
           <div className="mt-12 text-center">
             <a
-              href="https://tayafood.github.io/website/assets/docs/TAYAFOOD_PROFILE.pdf"
+              href={profileHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border-2 border-gray-200 px-6 py-3.5 text-sm font-semibold text-gray-700 transition hover:border-[#D71920] hover:text-[#D71920]"

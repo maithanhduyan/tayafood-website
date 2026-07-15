@@ -1,7 +1,7 @@
 import type { Dictionary } from "@/i18n";
 
 const IMAGES = {
-  factory: "https://tayafood.github.io/website/assets/images/factory-01.jpg",
+  factory: "/images/factory-01.jpg",
 };
 
 export default function Hero({ t }: { t: Dictionary }) {

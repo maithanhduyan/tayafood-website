@@ -4,7 +4,7 @@ import { getDictionary } from "@/i18n";
 import "./globals.css";
 
 const SITE_URL = "https://tayafood.com";
-const OG_IMAGE = "/images/product-09.jpg";
+const OG_IMAGE = "/images/product-05.jpg";
 
 export async function generateStaticParams() {
   return locales.map((locale) => ({ locale }));

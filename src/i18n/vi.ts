@@ -59,9 +59,6 @@ const vi = {
     cta: "Tải Catalog (PDF)",
     ctaProfile: "Tải Hồ Sơ Năng Lực",
     items: [
-      { category: "NÔNG SẢN TẨM VỊ", title: "Hạt Điều Tỏi Ớt Annuts", desc: "Giòn rụm, vị tỏi ớt nồng, hộp 200g cao cấp" },
-      { category: "NÔNG SẢN TẨM VỊ", title: "Hạt Điều Rong Biển Annuts", desc: "Hương vị biển đặc trưng, hộp 200g cao cấp" },
-      { category: "NÔNG SẢN TẨM VỊ", title: "Hạt Điều Phô Mai Annuts", desc: "Vị phô mai thơm béo, hộp 200g cao cấp" },
       { category: "XỐT & GIA VỊ LỎNG", title: "Gia Vị Xốt Đa Năng", desc: "Dùng để chấm, tẩm ướp, nấu nước lẩu" },
       { category: "GIA VỊ BỘT", title: "Gia Vị Rắc Tẩm", desc: "Dùng cho snack, khoai tây chiên, gà rán" },
       { category: "GIA VỊ BỘT", title: "Gia Vị Bột Soup", desc: "Dùng cho các loại mì, phở ăn liền" },
