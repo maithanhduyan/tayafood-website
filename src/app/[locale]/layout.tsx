@@ -71,6 +71,11 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <head>
+        {/* Zalo Platform domain verification (https://tayafood.com) */}
+        <meta
+          name="zalo-platform-site-verification"
+          content="SjMKEQ_uD1vu_8msgDCMFK77ZXcjiLLEE3an"
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
